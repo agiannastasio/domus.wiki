@@ -2,9 +2,6 @@ WordPress admin: [http://domusjazz.com/wp-admin](http://domusjazz.com/wp-admin)
 
 Ahí accedes con tus credenciales (user/password).
 
-## Home page
-La página de inicio muestra los 5 últimos **Eventos** y los **Albums** destacados.
-
 ## Eventos
 Se agregan/editan desde "Agenda". La data de cada Evento es:
 * Titulo: ahí va el nombre del evento, ej "Música efímera"
@@ -23,7 +20,11 @@ Es importante porque ese **permalink** (aka "slug") la van a compartir millones 
 
 Como anécdota, "Artistas" es un feature que al final la Directiva de Domus decidió suprimir, pero -a la derecha- se pueden poner los pibe que participaron del disco, como si fueran tags de un blog. Esto hubiera sido un golazo, de no ser por las turbulencias políticas que hostigan a la interna domuseana.
 
-Para que un album aparezca en el Home, tenés que ir a la derecha `Publish -> Visiblity -> Public y marcar "Stick this post to the front page"`
+**Para que un album aparezca en el Home**, tenés que ir a la derecha `Publish -> Visiblity -> Public y marcar "Stick this post to the front page"`
+
+
+## Home page
+La página de inicio muestra los 5 últimos **Eventos** y los **Albums** destacados ("sticky").
 
 ### About
-Esta página se edita desde la opción Pages. Ahí tenés una lista con todas las páginas, tratá de no tocar nada. Gracias.
+Esta página se edita desde la opción Pages. Ahí tenés una lista con todas las páginas, tratá de no romper nada. Gracias.
