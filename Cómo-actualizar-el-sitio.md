@@ -1,15 +1,23 @@
 WordPress admin: [http://domusjazz.com/wp-admin](http://domusjazz.com/wp-admin)
+Ahí accedes con tus credenciales (user/password).
 
 ## Home page
 La página de inicio muestra los 5 últimos **Eventos** y los **Albums** destacados.
 
 ### Eventos
 Se agregan/editan desde "Agenda". La data de cada Evento es:
-* Titulo (indispensable), ahí va el nombre del evento, ej "Música efímera"
-* Texto (opcional), acá podés poner data del evento
-* Flyer, lo agregás a la derecha "Establecer imagen destacada"
+* Titulo: ahí va el nombre del evento, ej "Música efímera"
+* Texto (opcional): acá podés poner data del evento
+* Flyer: lo agregás a la derecha "Establecer imagen destacada"
+
 Los últimos 5 eventos que agregues se van a ver en la página de inicio (esto se puede cambiar).
 
 ### Albums
 Se agregan/editan desde "Albums". Cada Album lleva la datita:
-*Título
+*Título: ahí va el nombre del album. **Be careful:** esto va a generar una página con ese nombre, ej: si ponés de título "Ad Libitum", WordPress te crea la página ``domusjazz.com/albums/ad-libitum/``
+Es importante porque ese **permalink** (aka "slug") la van a compartir millones de personas en facebook, tweetah, etc. Si te equivocás (escribiste algo mal) lo podés arreglar ahí mismo.
+* Texto: toda la data que quieras poner sobre el album (generalmente copiado del Bandcamp) incluido el reproductor de Bandcamp ("embed code").
+* Nombre del artista
+* Año de lanzamiento
+
+Como anécdota, "Artistas" es un feature que al final la Directiva de Domus decidió suprimir, pero -a la derecha- se pueden poner los pibe que participaron del disco, como si fueran tags de un blog. Esto hubiera sido un golazo, de no ser por las turbulencias políticas que hostigan a la interna domuseana.
