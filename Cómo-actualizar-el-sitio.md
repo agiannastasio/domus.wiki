@@ -15,8 +15,7 @@ Los últimos 5 eventos que agregues se van a ver en la página de inicio (esto s
 
 ## Albums
 Se agregan/editan desde "Albums". Cada Album lleva la datita:
-
-*Título: ahí va el nombre del album. **Be careful:** esto va a generar una página con ese nombre, ej: si ponés de título "Ad Libitum", WordPress te crea la página ``domusjazz.com/albums/ad-libitum/``
+* Título: ahí va el nombre del album. **Be careful:** esto va a generar una página con ese nombre, ej: si ponés de título "Ad Libitum", WordPress te crea la página ``domusjazz.com/albums/ad-libitum/``
 Es importante porque ese **permalink** (aka "slug") la van a compartir millones de personas en facebook, tweetah, etc. Si te equivocás (escribiste algo mal) lo podés arreglar ahí mismo.
 * Texto: toda la data que quieras poner sobre el album (generalmente copiado del Bandcamp) incluido el reproductor de Bandcamp ("embed code").
 * Nombre del artista
