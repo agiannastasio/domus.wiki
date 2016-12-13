@@ -1,4 +1,5 @@
 WordPress admin: [http://domusjazz.com/wp-admin](http://domusjazz.com/wp-admin)
+
 Ahí accedes con tus credenciales (user/password).
 
 ## Home page
@@ -21,3 +22,8 @@ Es importante porque ese **permalink** (aka "slug") la van a compartir millones 
 * Año de lanzamiento
 
 Como anécdota, "Artistas" es un feature que al final la Directiva de Domus decidió suprimir, pero -a la derecha- se pueden poner los pibe que participaron del disco, como si fueran tags de un blog. Esto hubiera sido un golazo, de no ser por las turbulencias políticas que hostigan a la interna domuseana.
+
+Para que un album aparezca en el Home, tenés que ir a la derecha `Publish -> Visiblity -> Public y marcar "Stick this post to the front page"`
+
+### About
+Esta página se edita desde la opción Pages. Ahí tenés una lista con todas las páginas, tratá de no tocar nada. Gracias.
