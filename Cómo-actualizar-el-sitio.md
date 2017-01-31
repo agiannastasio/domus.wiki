@@ -7,8 +7,9 @@ Se agregan/editan desde "Agenda". La data de cada Evento es:
 * Titulo: ahí va el nombre del evento, ej "Música efímera"
 * Texto (opcional): acá podés poner data del evento
 * Flyer: lo agregás a la derecha "Establecer imagen destacada"
+* El **permalink** (aka "slug") debe comenzar con la fecha del toque, en formato AAAA-MM-DD (ej 2017-20-05 para el 20 de Mayo de 2017). A las jams del Mingus les estoy poniendo la fecha nomás, tipo `domusjazz.com/agenda/**2017-02-02**/`
 
-Los últimos 5 eventos que agregues se van a ver en la página de inicio (esto se puede cambiar).
+Los últimos 5 eventos que agregues se van a ver en la página de inicio (esto lo puedo cambiar).
 
 ## Albums
 Se agregan/editan desde "Albums". Cada Album lleva la datita:
